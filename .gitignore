@@ -1,0 +1,26 @@
+# --- Python & Virtual Environments (The 9000 files!) ---
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# --- Quantum Espresso / Simulation Outputs ---
+# Keep your scripts, but ignore the massive results
+*.pwo
+*.wfc
+*.save/
+*.mix
+*.hub
+*.xml
+
+# --- VS Code / Cursor Settings ---
+.vscode/
+.idea/
+
+# --- OS Junk ---
+.DS_Store
+
+# --- Optional: Ignore the large Pseudopotentials ---
+# (Uncomment this if you can easily download them again)
+# pseudo/

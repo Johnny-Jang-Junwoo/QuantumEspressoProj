@@ -1,0 +1,24 @@
+*** buffer overflow detected ***: terminated
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+#0  0xcb70ca23e59 in ???
+#1  0xcb70ca22e75 in ???
+#2  0xcb70c64532f in ???
+#3  0xcb70c69eb2c in pthread_kill
+#4  0xcb70c64527d in gsignal
+#5  0xcb70c6288fe in abort
+#6  0xcb70c6297b5 in ???
+#7  0xcb70c736c48 in __fortify_fail
+#8  0xcb70c736603 in __chk_fail
+#9  0xcb70c737de4 in __snprintf_chk
+#10  0x570a8775b96e in ???
+#11  0x570a875791d7 in ???
+#12  0x570a875dd007 in ???
+#13  0x570a8745d0c7 in ???
+#14  0x570a8745bf22 in ???
+#15  0xcb70c62a1c9 in ???
+#16  0xcb70c62a28a in __libc_start_main
+#17  0x570a8745bf54 in ???
+#18  0xffffffffffffffff in ???
